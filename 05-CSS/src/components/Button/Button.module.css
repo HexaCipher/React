@@ -1,0 +1,7 @@
+.btn{
+    border: 1px solid black;
+    background-color: red;
+    width: fit-content;
+    padding: 10px 20px;
+    margin: 20px;
+}
